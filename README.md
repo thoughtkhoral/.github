@@ -11,11 +11,10 @@ not here.
 
 ## Current project status
 
-The [organization profile](profile/README.md#current-state-status-reviewed-2026-11-20)
-summarizes the implemented MVP, verified native Codex worker, remaining Task 9
-room-stack/browser/live checks and the next verification milestone. Detailed
-scope and evidence remain in the project home's
-[cross-project status guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/codex-conversation-status.md).
+The organization profile summarizes the implemented MVP, the Codex browser
+checkpoint, the local Pi candidate and the next live verification for each.
+The project home records exact source applicability and evidence.
+[Organization profile](profile/README.md#current-implementation-status) · [Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/workspace-status.md)
 
 ## Contents
 
