@@ -16,6 +16,7 @@ COMPONENTS = (
     "thought-khoral-agent-gateway",
     "thought-khoral-platform",
     "thought-khoral-codex-agent",
+    "thought-khoral-pi-agent",
 )
 SKIP_DIRECTORIES = {
     ".git", ".github", ".superpowers", ".worktrees", "node_modules", "target", "vendor", "dist"

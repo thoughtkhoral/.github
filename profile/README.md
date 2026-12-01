@@ -31,11 +31,11 @@ verification inputs. [Workspace guide](https://github.com/thoughtkhoral/thought-
 | --- | --- | --- |
 | Governed-room MVP | Authenticated rooms, ordered events, mention-aware delivery, human `/decisions` and audited deletion. The default deterministic-stack smoke passed at its recorded source inputs. | Local development evidence; no production acceptance. |
 | Codex conversation POC | Explicit human targeting, authorized room history, shared continuation and fresh-session controls. A provider-isolated browser retry passed four checks with two fixture humans and zero Codex turns. | Live-turn matrix and aggregate Task 9 review remain open. |
-| Pi room text-turn candidate | The standalone SDK worker passed one live EnMaaS turn. Two fixture humans verified shared room replies and transcript continuation with a mock provider. | Full Compose browser acceptance with Keycloak and live EnMaaS remains open. |
+| Pi room text-turn candidate | The [independent Pi agent](https://github.com/thoughtkhoral/thought-khoral-pi-agent) owns the SDK worker and image. Two fixture humans verified shared replies and transcript continuation with a mock provider. | Full Compose browser acceptance with Keycloak and live EnMaaS remains open. |
 | Native Codex worker | Linux AMD64/ARM64 tests passed on Rust 1.85.0 and 1.93.1: 46 tests per cell. Both package-policy captures passed using the pinned Rust 1.93.1 builder. | Worker/package evidence does not establish live account access or full room-stack acceptance. |
 | Contracts | Conversation v1.1.0 is published at verified source `f1c8621`, with verified downloads and released broker/UI consumers. The separate Pi text-turn schema is on a local candidate. | Each agent profile follows its own acceptance track. |
 | Memory engine | Incubating room-scoped, in-memory ingestion/provenance proof with fixture extraction and an inactive draft adapter. | No active memory proposer, Codex memory integration, Cognee or durable storage. |
-| Specifications and docs | Workspace and component specs identify published artifacts, canonical checkouts and local candidates. Published link checks cover all seven components. | Verification evidence stays attached to its original source and environment. |
+| Specifications and docs | Workspace and component specs identify published artifacts, canonical checkouts and candidates. Link checks cover all eight components. | Verification evidence stays attached to its original source and environment. |
 
 The [retained native worker run](https://github.com/thoughtkhoral/thought-khoral-codex-agent/actions/runs/44604155672)
 passed all four native compiler cells and both package/capture jobs. The
