@@ -32,7 +32,7 @@ The workspace guide records the reviewed source and verification inputs.
 | --- | --- | --- |
 | Governed-room MVP | Authenticated rooms, ordered events, mention-aware delivery, human `/decisions` and audited deletion. The default deterministic-stack smoke passed at its recorded source inputs. | Local development evidence; no production acceptance. |
 | Codex conversation POC | Explicit human targeting, authorized room history, shared continuation and fresh-session controls. A provider-isolated browser retry passed four checks with two fixture humans and zero Codex turns. | Live-turn matrix and aggregate Task 9 review remain open. |
-| Pi room text-turn candidate | The [independent Pi agent](https://github.com/thoughtkhoral/thought-khoral-pi-agent) owns the SDK worker and image. Two fixture humans verified shared replies and transcript continuation with a mock provider. | Full Compose browser acceptance with Keycloak and live EnMaaS remains open. |
+| Pi room text-turn candidate | Two Keycloak fixture users completed live EnMaaS turns in a local packaged Compose fixture and replayed both persisted replies. | Rehearse Pi and Action Items together with two humans. |
 | Native Codex worker | Linux AMD64/ARM64 tests passed on Rust 1.85.0 and 1.93.1: 46 tests per cell. Both package-policy captures passed using the pinned Rust 1.93.1 builder. | Worker/package evidence does not establish live account access or full room-stack acceptance. |
 | Contracts | Conversation v1.1.0 is published at verified source `f1c8621`, with verified downloads and released broker/UI consumers. The separate Pi schema is on its candidate branch. | Each agent profile follows its own acceptance track. |
 | Memory engine | Incubating room-scoped, in-memory ingestion/provenance proof with fixture extraction and an inactive draft adapter. | No active memory proposer, Codex memory integration, Cognee or durable storage. |
@@ -51,8 +51,8 @@ passed across all eight components.
 
 Codex Task 9 proceeds to the live multi-human matrix, including an intervening
 room fact, restart and continuation, a fresh session, settings restoration and
-tool and egress checks. Pi proceeds to the packaged browser test with Keycloak
-fixture identities and live EnMaaS.
+tool and egress checks. The next Pi demo rehearsal pairs it with the Action
+Items Agent in one room with two humans.
 [Codex acceptance plan](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/.ai/specs/how/codex-room-conversations-implementation-plan.md) · [Capability roadmap](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/roadmap.md)
 
 Image publication and production verification remain separate gates. Open
