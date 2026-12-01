@@ -11,10 +11,10 @@ not here.
 
 ## Current project status
 
-The organization profile summarizes the implemented MVP, the Codex browser
-checkpoint, the local Pi candidate and the next live verification for each.
+The organization profile lists all eight component repositories, summarizes
+the Codex browser checkpoint, and links the independent Pi worker.
 The project home records exact source applicability and evidence.
-[Organization profile](profile/README.md#current-implementation-status) · [Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/workspace-status.md)
+[Organization profile](profile/README.md#active-component-repositories) · [Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/workspace-status.md)
 
 ## Contents
 

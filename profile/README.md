@@ -9,13 +9,13 @@ focus is a technical MVP for governed, real-time rooms and human-controlled
 decisions, alongside experimental Codex and Pi agent integrations.
 ThoughtKhoral is in active development and welcomes technical evaluation and
 feedback. The [project home](https://github.com/thoughtkhoral/thought-khoral)
-and [repository map](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/repository-map.md)
+and [repository map](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/repository-map.md)
 describe the architecture and cross-project boundaries.
 
 For implementation status, interface support and remaining acceptance work,
-see the [cross-project Codex status guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/codex-conversation-status.md),
-the [compatibility matrix](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/compatibility-matrix.md),
-and [capability roadmap](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/roadmap.md).
+see the [workspace status](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/workspace-status.md),
+the [compatibility matrix](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/compatibility-matrix.md),
+and [capability roadmap](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/roadmap.md).
 
 <a id="current-state-status-reviewed-2026-11-19"></a>
 <a id="current-state-status-reviewed-2026-11-20"></a>
@@ -23,9 +23,10 @@ and [capability roadmap](https://github.com/thoughtkhoral/thought-khoral/blob/ma
 ## Current implementation status
 
 The governed-room MVP and experimental Codex integration are available on
-their owning repositories' `main` branches. Pi is implemented on local
-candidate branches. The workspace guide records immutable release and
-verification inputs. [Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/workspace-status.md)
+their owning repositories' `main` branches. The independent Pi worker is on
+its own `main`, and its room integration is on published candidate branches.
+The workspace guide records the reviewed source and verification inputs.
+[Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/workspace-status.md)
 
 | Area | Verified or implemented | Remaining boundary |
 | --- | --- | --- |
@@ -33,7 +34,7 @@ verification inputs. [Workspace guide](https://github.com/thoughtkhoral/thought-
 | Codex conversation POC | Explicit human targeting, authorized room history, shared continuation and fresh-session controls. A provider-isolated browser retry passed four checks with two fixture humans and zero Codex turns. | Live-turn matrix and aggregate Task 9 review remain open. |
 | Pi room text-turn candidate | The [independent Pi agent](https://github.com/thoughtkhoral/thought-khoral-pi-agent) owns the SDK worker and image. Two fixture humans verified shared replies and transcript continuation with a mock provider. | Full Compose browser acceptance with Keycloak and live EnMaaS remains open. |
 | Native Codex worker | Linux AMD64/ARM64 tests passed on Rust 1.85.0 and 1.93.1: 46 tests per cell. Both package-policy captures passed using the pinned Rust 1.93.1 builder. | Worker/package evidence does not establish live account access or full room-stack acceptance. |
-| Contracts | Conversation v1.1.0 is published at verified source `f1c8621`, with verified downloads and released broker/UI consumers. The separate Pi text-turn schema is on a local candidate. | Each agent profile follows its own acceptance track. |
+| Contracts | Conversation v1.1.0 is published at verified source `f1c8621`, with verified downloads and released broker/UI consumers. The separate Pi schema is on its candidate branch. | Each agent profile follows its own acceptance track. |
 | Memory engine | Incubating room-scoped, in-memory ingestion/provenance proof with fixture extraction and an inactive draft adapter. | No active memory proposer, Codex memory integration, Cognee or durable storage. |
 | Specifications and docs | Workspace and component specs identify published artifacts, canonical checkouts and candidates. Link checks cover all eight components. | Verification evidence stays attached to its original source and environment. |
 
@@ -41,8 +42,8 @@ The [retained native worker run](https://github.com/thoughtkhoral/thought-khoral
 passed all four native compiler cells and both package/capture jobs. The
 [approved native acceptance record](https://github.com/thoughtkhoral/thought-khoral-codex-agent/blob/main/.ai/specs/how/linux-worker-acceptance.md)
 retains exact source, lock, proof and artifact identities. The
-[published documentation check](https://github.com/thoughtkhoral/.github/actions/runs/44604555518)
-also passed across all seven components.
+[published documentation check](https://github.com/thoughtkhoral/.github/actions/runs/46575157936)
+passed across all eight components.
 
 <a id="next-verification-milestone"></a>
 
@@ -52,7 +53,7 @@ Codex Task 9 proceeds to the live multi-human matrix, including an intervening
 room fact, restart and continuation, a fresh session, settings restoration and
 tool and egress checks. Pi proceeds to the packaged browser test with Keycloak
 fixture identities and live EnMaaS.
-[Codex acceptance plan](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/how/codex-room-conversations-implementation-plan.md) · [Capability roadmap](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/roadmap.md)
+[Codex acceptance plan](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/.ai/specs/how/codex-room-conversations-implementation-plan.md) · [Capability roadmap](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/roadmap.md)
 
 Image publication and production verification remain separate gates. Open
 remote-agent admission is deferred. The former `Decision:` prefix
@@ -68,9 +69,9 @@ this order:
 3. **Trace it:** inspect the [room gateway](https://github.com/thoughtkhoral/thought-khoral-room-gateway), which owns the authenticated event boundary.
 4. **Verify it:** read the [contracts](https://github.com/thoughtkhoral/thought-khoral-contracts), the compatibility authority for the room protocol.
 
-The repository READMEs contain setup and verification details. To evaluate the
-separate Codex conversation POC, start with its
-[cross-project status and verification guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/codex-conversation-status.md).
+The repository READMEs contain setup and verification details. The workspace
+demo guide covers the deterministic agents, Pi, and the planned Pi and Codex
+rehearsal. [Demo guide](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/usage-examples.md#multi-human-demo-paths)
 
 ## What the MVP demonstrates
 
@@ -80,23 +81,21 @@ separate Codex conversation POC, start with its
 - Human creation, confirmation, editing, dismissal, and audited deletion of
   decisions through the `/decisions` workflow.
 
-## Active MVP repositories
+<a id="active-mvp-repositories"></a>
+<a id="incubating-work"></a>
 
-| Repository | Owns | Evaluation focus |
+## Active component repositories
+
+| Repository | Stage | Owns |
 | --- | --- | --- |
-| [Platform](https://github.com/thoughtkhoral/thought-khoral-platform) | Rootless local composition and Kubernetes-manifest validation. | Can the MVP be reproduced and verified locally? |
-| [Workspace UI](https://github.com/thoughtkhoral/thought-khoral-workspace-ui) | Browser workspace, chat stream, agent task updates, and decision controls. | Is the human-in-the-loop room experience understandable? |
-| [Room Gateway](https://github.com/thoughtkhoral/thought-khoral-room-gateway) | Authenticated WebSocket rooms, event persistence, replay, and authorization. | Are the runtime and security boundaries clear? |
-| [Contracts](https://github.com/thoughtkhoral/thought-khoral-contracts) | Versioned room and conversation schemas, protocol documentation, and compatibility fixtures. | Are the protocols durable, inspectable, and sufficient? |
-
-## Incubating work
-
-These repositories have active proofs or experimental integrations, but are not
-production services:
-
-- [Memory Engine](https://github.com/thoughtkhoral/thought-khoral-memory-engine) — a room-scoped, provenance-preserving ingestion proof; Codex memory integration, Cognee, and durable storage are deferred.
-- [Agent Gateway](https://github.com/thoughtkhoral/thought-khoral-agent-gateway) — a deterministic local A2A reference agent plus opt-in Codex mediation; open remote-agent admission remains deferred.
-- [Codex Agent](https://github.com/thoughtkhoral/thought-khoral-codex-agent) — an independent provider-free worker for history-aware room conversations; packaged-stack and live-provider acceptance remain open.
+| [Platform](https://github.com/thoughtkhoral/thought-khoral-platform) | MVP | Rootless local Compose, development identity, and Kubernetes manifest validation. |
+| [Workspace UI](https://github.com/thoughtkhoral/thought-khoral-workspace-ui) | MVP | Browser chat, agent task updates, and human decision controls. |
+| [Room Gateway](https://github.com/thoughtkhoral/thought-khoral-room-gateway) | MVP | Authenticated rooms, agent admission, event persistence, and replay. |
+| [Contracts](https://github.com/thoughtkhoral/thought-khoral-contracts) | MVP | Versioned schemas, protocol documentation, and compatibility fixtures. |
+| [Agent Gateway](https://github.com/thoughtkhoral/thought-khoral-agent-gateway) | Incubating | Deterministic Reference Agent dispatch, opt-in Codex mediation, and Pi mediation on its candidate branch. |
+| [Codex Agent](https://github.com/thoughtkhoral/thought-khoral-codex-agent) | Incubating | Independent Codex worker for history-aware room turns. The browser fixture passed without model turns. |
+| [Pi Agent](https://github.com/thoughtkhoral/thought-khoral-pi-agent) | Incubating | Independent Pi SDK worker, standalone tests, and container build for the opt-in room profile. |
+| [Memory Engine](https://github.com/thoughtkhoral/thought-khoral-memory-engine) | Incubating | In-memory room ingestion and provenance. Cognee and durable storage remain deferred. |
 
 ## Feedback is welcome
 
