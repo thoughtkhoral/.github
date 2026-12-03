@@ -44,12 +44,14 @@ Explain any compatibility, security, operational, or documentation impact.
 Keep credentials, private data, generated CI artifacts and unrelated formatting
 out of the PR.
 
-The maintainer closing a merged PR verifies the result on `main` and retires
-the remote topic branch once its dependencies have cleared. Each checkout owner
-removes their own clean, unused worktree and local branch. Record the owner,
-pinned revision, purpose and retirement condition for retained branches or
-worktrees. Keep exact release and acceptance evidence available through durable
-refs or verified archives.
+Before merging, the maintainer checks for dependencies on the remote topic
+branch. Protect any branch still needed by name from automatic deletion, or
+move its dependencies to a durable reference before merging. After merging,
+verify the result on `main` and retire the remote topic branch once its
+dependencies have cleared. Each checkout owner removes their own clean, unused
+worktree and local branch. Record the owner, pinned revision, purpose and
+retirement condition for retained branches or worktrees. Keep exact release and
+acceptance evidence available through durable refs or verified archives.
 [Git workflow and repository maintenance](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/how/git-workflow.md)
 
 ## Security
