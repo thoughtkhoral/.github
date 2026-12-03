@@ -38,10 +38,19 @@ governing specification.
 
 ## Pull requests
 
-Use a focused branch and include tests or verification commands. Explain any
-compatibility, security, operational, or documentation impact. Do not include
-credentials, private data, generated artifacts that should be produced by CI,
-or unrelated formatting changes.
+Start a focused topic branch from the current `origin/main` in the owning
+repository. Include tests or verification commands and the tested revision.
+Explain any compatibility, security, operational, or documentation impact.
+Keep credentials, private data, generated CI artifacts and unrelated formatting
+out of the PR.
+
+The maintainer closing a merged PR verifies the result on `main` and retires
+the remote topic branch once its dependencies have cleared. Each checkout owner
+removes their own clean, unused worktree and local branch. Record the owner,
+pinned revision, purpose and retirement condition for retained branches or
+worktrees. Keep exact release and acceptance evidence available through durable
+refs or verified archives.
+[Git workflow and repository maintenance](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/how/git-workflow.md)
 
 ## Security
 

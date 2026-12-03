@@ -16,3 +16,14 @@
 - [ ] Compatibility and security impact was considered.
 - [ ] Documentation and generated-content impact was considered.
 - [ ] No credentials or private data are included.
+
+## Merge closeout
+
+<!-- Record the merge commit and any cross-repository dependency. Complete the
+closeout after merge. The maintainer handles the remote branch and each
+checkout owner handles their local worktree and branch. -->
+
+- [ ] Confirm the verified result is on the intended base.
+- [ ] Retire the topic branch and unused local checkout, or link the retention record.
+
+[Git workflow and repository maintenance](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/how/git-workflow.md)
