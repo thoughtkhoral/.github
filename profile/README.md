@@ -12,21 +12,41 @@ feedback. The [project home](https://github.com/thoughtkhoral/thought-khoral)
 and [repository map](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/repository-map.md)
 describe the architecture and cross-project boundaries.
 
-For implementation status, interface support and remaining acceptance work,
-see the [workspace status](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/workspace-status.md),
-the [compatibility matrix](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/compatibility-matrix.md),
-and [capability roadmap](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/roadmap.md).
+<a id="what-the-mvp-demonstrates"></a>
+
+## What can be demonstrated
+
+- **Two people in a governed room.** Join the same room, exchange room-wide or
+  targeted messages, and reload to see the history each person can access.
+  Use `/decisions` to confirm or edit a decision and show the audit trail for
+  deletion.
+- **Two people continuing a conversation with Pi.** One person starts with the
+  Pi selector and the other addresses `@pi-agent` about an earlier message.
+  In the live browser fixture with a self-hosted model, both people saw each
+  reply exactly once, including after reload.
+- **A shared Codex conversation.** Synthetic UI tests cover continuation and
+  starting a fresh agent thread while keeping the room history. A separate
+  two-person browser check verified access, delivery rules, and defaults with
+  provider access blocked. Live Codex turns remain open.
+- **Multiple agents in one room.** The Action Items Agent extracts a formatted
+  item and the Reference Agent can return a cited summary when its dispatcher
+  is running. Pairing Action Items with the Reference Agent or Pi still needs
+  a joint rehearsal. A Pi and Codex demo needs a combined profile.
+
+[Workspace demo summary](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/README.md#what-can-be-demonstrated) · [Demo walkthroughs](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/usage-examples.md#multi-human-demo-paths)
 
 <a id="current-state-status-reviewed-2026-11-19"></a>
 <a id="current-state-status-reviewed-2026-11-20"></a>
 
 ## Current implementation status
 
+Generated 2026-12-03
+
 The governed-room MVP and experimental Codex integration are available on
 their owning repositories' `main` branches. The independent Pi worker is on
 its own `main`, and its room integration is on published candidate branches.
 The workspace guide records the reviewed source and verification inputs.
-[Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/workspace-status.md)
+[Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/workspace-status.md) · [Compatibility matrix](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/compatibility-matrix.md)
 
 | Area | Verified or implemented | Remaining boundary |
 | --- | --- | --- |
@@ -72,14 +92,6 @@ this order:
 The repository READMEs contain setup and verification details. The workspace
 demo guide covers the deterministic agents, Pi, and the planned Pi and Codex
 rehearsal. [Demo guide](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/usage-examples.md#multi-human-demo-paths)
-
-## What the MVP demonstrates
-
-- Authenticated, governed rooms.
-- Real-time room events with a defined protocol boundary.
-- Room-wide and mentioned-only chat delivery with governed audiences.
-- Human creation, confirmation, editing, dismissal, and audited deletion of
-  decisions through the `/decisions` workflow.
 
 <a id="active-mvp-repositories"></a>
 <a id="incubating-work"></a>
