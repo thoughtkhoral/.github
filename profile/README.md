@@ -9,7 +9,7 @@ focus is a technical MVP for governed, real-time rooms and human-controlled
 decisions, alongside experimental Codex and Pi agent integrations.
 ThoughtKhoral is in active development and welcomes technical evaluation and
 feedback. The [project home](https://github.com/thoughtkhoral/thought-khoral)
-and [repository map](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/repository-map.md)
+and [repository map](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/repository-map.md)
 describe the architecture and cross-project boundaries.
 
 <a id="what-the-mvp-demonstrates"></a>
@@ -33,7 +33,7 @@ describe the architecture and cross-project boundaries.
   is running. Pairing Action Items with the Reference Agent or Pi still needs
   a joint rehearsal. A Pi and Codex demo needs a combined profile.
 
-[Workspace demo summary](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/README.md#what-can-be-demonstrated) · [Demo walkthroughs](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/usage-examples.md#multi-human-demo-paths)
+[Workspace demo summary](https://github.com/thoughtkhoral/thought-khoral/blob/main/README.md#what-can-be-demonstrated) · [Demo walkthroughs](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/usage-examples.md#multi-human-demo-paths)
 
 <a id="current-state-status-reviewed-2026-11-19"></a>
 <a id="current-state-status-reviewed-2026-11-20"></a>
@@ -46,7 +46,7 @@ The governed-room MVP and experimental Codex integration are available on
 their owning repositories' `main` branches. The independent Pi worker is on
 its own `main`, and its room integration is on published candidate branches.
 The workspace guide records the reviewed source and verification inputs.
-[Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/workspace-status.md) · [Compatibility matrix](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/compatibility-matrix.md)
+[Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/workspace-status.md) · [Compatibility matrix](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/compatibility-matrix.md)
 
 | Area | Verified or implemented | Remaining boundary |
 | --- | --- | --- |
@@ -73,7 +73,7 @@ Codex Task 9 proceeds to the live multi-human matrix, including an intervening
 room fact, restart and continuation, a fresh session, settings restoration and
 tool and egress checks. The next Pi demo rehearsal pairs it with the Action
 Items Agent in one room with two humans.
-[Codex acceptance plan](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/.ai/specs/how/codex-room-conversations-implementation-plan.md) · [Capability roadmap](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/roadmap.md)
+[Codex acceptance plan](https://github.com/thoughtkhoral/thought-khoral/blob/main/.ai/specs/how/codex-room-conversations-implementation-plan.md) · [Capability roadmap](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/roadmap.md)
 
 Image publication and production verification remain separate gates. Open
 remote-agent admission is deferred. The former `Decision:` prefix
@@ -91,7 +91,7 @@ this order:
 
 The repository READMEs contain setup and verification details. The workspace
 demo guide covers the deterministic agents, Pi, and the planned Pi and Codex
-rehearsal. [Demo guide](https://github.com/thoughtkhoral/thought-khoral/blob/docs/task9-acceptance-resumption-20261130/docs/usage-examples.md#multi-human-demo-paths)
+rehearsal. [Demo guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/usage-examples.md#multi-human-demo-paths)
 
 <a id="active-mvp-repositories"></a>
 <a id="incubating-work"></a>
