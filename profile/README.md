@@ -28,10 +28,12 @@ describe the architecture and cross-project boundaries.
   starting a fresh agent thread while keeping the room history. A separate
   two-person browser check verified access, delivery rules, and defaults with
   provider access blocked. Live Codex turns remain open.
-- **Multiple agents in one room.** The Action Items Agent extracts a formatted
-  item and the Reference Agent can return a cited summary when its dispatcher
-  is running. Pairing Action Items with the Reference Agent or Pi still needs
-  a joint rehearsal. A Pi and Codex demo needs a combined profile.
+- **Two people working with the Brief and Reference Agents.** One person
+  publishes a room-wide brief and the other asks the Reference Agent for a
+  cited summary by brief ID. The Brief Agent can also delegate a summary to
+  the Reference Agent. In the packaged room v2 rehearsal, both people saw the
+  same ordered events after reload, and targeted messages stayed private.
+  [Room v2 rehearsal](https://github.com/thoughtkhoral/thought-khoral-platform/blob/595fd84201a0a17b3097884db346a4406386a516/docs/room-v2-rehearsal-2026-12-08.md)
 
 [Workspace demo summary](https://github.com/thoughtkhoral/thought-khoral/blob/main/README.md#what-can-be-demonstrated) · [Demo walkthroughs](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/usage-examples.md#multi-human-demo-paths)
 
@@ -40,21 +42,21 @@ describe the architecture and cross-project boundaries.
 
 ## Current implementation status
 
-Generated 2026-12-03
+Generated 2026-12-08
 
-The governed-room MVP and experimental Codex integration are available on
-their owning repositories' `main` branches. The independent Pi worker is on
-its own `main`, and its room integration is on published candidate branches.
-The workspace guide records the reviewed source and verification inputs.
+The governed-room MVP, controlled room v2 profile, and experimental Codex
+and Pi integrations are available on their owning repositories' `main`
+branches. The workspace guide records the verified source and rehearsal inputs.
 [Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/workspace-status.md) · [Compatibility matrix](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/compatibility-matrix.md)
 
 | Area | Verified or implemented | Remaining boundary |
 | --- | --- | --- |
 | Governed-room MVP | Authenticated rooms, ordered events, mention-aware delivery, human `/decisions` and audited deletion. The default deterministic-stack smoke passed at its recorded source inputs. | Local development evidence; no production acceptance. |
+| Controlled room v2 | Two Keycloak users verified skill admission, cited summaries, one-hop delegation, targeted-message privacy, ordered replay, and v1 fallback. The merge smoke test also verified the participant drawer at four widths. | Verified with the opt-in, disposable Compose profile. |
 | Codex conversation POC | Explicit human targeting, authorized room history, shared continuation and fresh-session controls. A provider-isolated browser retry passed four checks with two fixture humans and zero Codex turns. | Live-turn matrix and aggregate Task 9 review remain open. |
-| Pi room text-turn candidate | Two Keycloak fixture users completed live turns against a self-hosted model in a local packaged Compose fixture and replayed both persisted replies. | Rehearse Pi and Action Items together with two humans. |
+| Pi room text turns | Two Keycloak fixture users completed live turns against a self-hosted model in a local packaged Compose fixture and replayed both persisted replies. | Rehearse Pi and Action Items together with two humans. |
 | Native Codex worker | Linux AMD64/ARM64 tests passed on Rust 1.85.0 and 1.93.1: 46 tests per cell. Both package-policy captures passed using the pinned Rust 1.93.1 builder. | Worker/package evidence does not establish live account access or full room-stack acceptance. |
-| Contracts | Conversation v1.1.0 is published at verified source `f1c8621`, with verified downloads and released broker/UI consumers. The separate Pi schema is on its candidate branch. | Each agent profile follows its own acceptance track. |
+| Contracts | The room v2 release adds skill invocation and agent delegation. Conversation v1.1.0 is published, and the separate Pi room text-turn schema is integrated. | Each agent profile follows its own acceptance track. |
 | Memory engine | Incubating room-scoped, in-memory ingestion/provenance proof with fixture extraction and an inactive draft adapter. | No active memory proposer, Codex memory integration, Cognee or durable storage. |
 | Specifications and docs | Workspace and component specs identify published artifacts, canonical checkouts and candidates. Link checks cover all eight components. | Verification evidence stays attached to its original source and environment. |
 
@@ -90,7 +92,7 @@ this order:
 4. **Verify it:** read the [contracts](https://github.com/thoughtkhoral/thought-khoral-contracts), the compatibility authority for the room protocol.
 
 The repository READMEs contain setup and verification details. The workspace
-demo guide covers the deterministic agents, Pi, and the planned Pi and Codex
+demo guide covers room v2, the deterministic agents, Pi, and the planned Pi and Codex
 rehearsal. [Demo guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/usage-examples.md#multi-human-demo-paths)
 
 <a id="active-mvp-repositories"></a>
@@ -104,7 +106,7 @@ rehearsal. [Demo guide](https://github.com/thoughtkhoral/thought-khoral/blob/mai
 | [Workspace UI](https://github.com/thoughtkhoral/thought-khoral-workspace-ui) | MVP | Browser chat, agent task updates, and human decision controls. |
 | [Room Gateway](https://github.com/thoughtkhoral/thought-khoral-room-gateway) | MVP | Authenticated rooms, agent admission, event persistence, and replay. |
 | [Contracts](https://github.com/thoughtkhoral/thought-khoral-contracts) | MVP | Versioned schemas, protocol documentation, and compatibility fixtures. |
-| [Agent Gateway](https://github.com/thoughtkhoral/thought-khoral-agent-gateway) | Incubating | Deterministic Reference Agent dispatch, opt-in Codex mediation, and Pi mediation on its candidate branch. |
+| [Agent Gateway](https://github.com/thoughtkhoral/thought-khoral-agent-gateway) | Incubating | Reference and Brief Agent dispatch, plus opt-in Codex and Pi mediation. |
 | [Codex Agent](https://github.com/thoughtkhoral/thought-khoral-codex-agent) | Incubating | Independent Codex worker for history-aware room turns. The browser fixture passed without model turns. |
 | [Pi Agent](https://github.com/thoughtkhoral/thought-khoral-pi-agent) | Incubating | Independent Pi SDK worker, standalone tests, and container build for the opt-in room profile. |
 | [Memory Engine](https://github.com/thoughtkhoral/thought-khoral-memory-engine) | Incubating | In-memory room ingestion and provenance. Cognee and durable storage remain deferred. |
