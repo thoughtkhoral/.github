@@ -11,10 +11,12 @@ not here.
 
 ## Current project status
 
-The organization profile lists all eight component repositories, summarizes
-the Codex browser checkpoint, and links the independent Pi worker.
-The project home records exact source applicability and evidence.
-[Organization profile](profile/README.md#active-component-repositories) · [Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/workspace-status.md)
+The organization profile leads with the conference-room concept, lists all
+eight component repositories, summarizes reference demos, and points idea
+contributors to issues. The project home owns the
+[concept and engagement](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/concept-and-engagement.md)
+orientation and exact source applicability.
+[Organization profile](profile/README.md) · [Workspace guide](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/workspace-status.md)
 
 ## Contents
 
