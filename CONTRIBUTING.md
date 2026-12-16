@@ -4,6 +4,13 @@ Thank you for helping improve ThoughtKhoral. The project uses specifications as
 durable memory and as the source of truth for implementation and generated
 documentation.
 
+**Primary early contribution:** concept buy-in feedback and clearly articulated
+ideas—especially the many-human / many-agent conference-room ambition, goals and
+decisions, agent roles, and skill patterns. You do **not** need to write code or
+edit `.ai/specs` to help. Read
+[concept and engagement](https://github.com/thoughtkhoral/thought-khoral/blob/main/docs/concept-and-engagement.md)
+first when proposing product direction.
+
 ## Start with an issue
 
 Open an issue in the repository that owns the affected behavior. Use the issue
@@ -16,9 +23,11 @@ form that best matches the request:
 - architecture or governance proposal; or
 - deployment and operational problem.
 
-Include the user outcome, affected repository, relevant version or contract,
-reproduction details, and acceptance evidence where applicable. Maintainers may
-move an issue to the repository with the correct ownership.
+For idea and direction feedback, prefer a feature or architecture/governance
+issue and state the intended outcome in plain language. Include the user
+outcome, affected repository, relevant version or contract, reproduction
+details, and acceptance evidence where applicable. Maintainers may move an
+issue to the repository with the correct ownership.
 
 ## Specification-first flow
 
